@@ -1,4 +1,4 @@
-Local face motion input for the New Year ingot game
+Local face, hand and body motion input for event-kit games
 
 SDK: @mediapipe/tasks-vision 1.2.3, Google MediaPipe contributors.
 License: Apache License 2.0. See the accompanying LICENSE.txt.
@@ -18,6 +18,15 @@ https://github.com/google-ai-edge/mediapipe
 https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE
 
 No affiliation or endorsement by Google is implied.
+Additional official MediaPipe models (float16, revision 1):
+Hand Landmarker:
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+Pose Landmarker Lite:
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+Model documentation:
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+
 The sheep artwork and MSRA visual material have separate usage rights.
 Review the exact SDK, model and transitive notices under your organization's
 open-source and privacy approval process before production deployment.
