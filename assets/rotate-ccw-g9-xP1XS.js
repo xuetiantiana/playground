@@ -1,4 +1,4 @@
-import{s as a}from"./index-C_Hn5Sh3.js";/**
+import{s as a}from"./index-B4k2Tr-Z.js";/**
  * @license @lucide/vue v1.80.0 - ISC
  *
  * This source code is licensed under the ISC license.
