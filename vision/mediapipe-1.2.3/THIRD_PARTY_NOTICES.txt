@@ -19,6 +19,8 @@ https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE
 
 No affiliation or endorsement by Google is implied.
 Additional official MediaPipe models (float16, revision 1):
+Face Detector (BlazeFace short-range, experimental comparison only):
+https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite
 Hand Landmarker:
 https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
 Pose Landmarker Lite:

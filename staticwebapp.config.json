@@ -1,6 +1,7 @@
 {
   "mimeTypes": {
     ".task": "application/octet-stream",
+    ".tflite": "application/octet-stream",
     ".wasm": "application/wasm"
   }
 }
